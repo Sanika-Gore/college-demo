@@ -1,4 +1,4 @@
 # college-demo
 This is my first Repository.
 <br>
-Author-Sanika Gore
+Author-Sanika(college-demo)
